@@ -16,7 +16,7 @@ A real-time stock broker dashboard that lets users log in with their email, subs
 | Frontend | React 19 + Vite                     |
 | Backend  | Node.js + Express                   |
 | Realtime | Socket.io                           |
-| Storage  | In-memory (suitable for demo/dev)   |
+| Storage  | In-memory                           |
 
 ## Project Structure
 
